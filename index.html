@@ -1,1 +1,647 @@
 
+<<<<<<< HEAD
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felix Tran | Portfolio</title>
+
+<meta name="description" content="Personal portfolio showcasing projects, blogs, teams and achievements.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --bg: #090b14;
+  --card: #111525;
+  --text: #f4f5ff;
+  --muted: #394165;
+  --accent: #ff7b7b;
+  --border: #252a40;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(9,11,20,.92);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--border);
+}
+
+nav {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--muted);
+  font-size: 14px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  color: white;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 90px 0;
+}
+
+.tag {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 7vw, 76px);
+  line-height: 1.12;
+  margin: 20px 0;
+  max-width: 850px;
+}
+
+.gradient {
+  background: linear-gradient(90deg,#a78bfa,#60a5fa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: var(--muted);
+  max-width: 600px;
+  font-size: 17px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 13px 23px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.primary {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary {
+  border: 1px solid var(--border);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  opacity: .85;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 85px 0;
+}
+
+.section-title {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.section-desc {
+  color: var(--muted);
+  margin-bottom: 35px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 35px;
+}
+
+.about-text, .about-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-top: 15px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.skill {
+  background: #20233b;
+  padding: 7px 13px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #c5b5ff;
+}
+
+/* PROJECTS / BLOGS / TEAMS */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+.card-image {
+  height: 175px;
+  background: linear-gradient(135deg,#29204c,#172e50);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+}
+
+.card-content {
+  padding: 23px;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.card-link {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* CONTACT */
+
+.contact-box {
+  background: linear-gradient(135deg,#19152e,#111c35);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contact-box p {
+  color: var(--muted);
+  margin: 15px auto 25px;
+  max-width: 550px;
+}
+
+/* FOOTER */
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 30px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.socials {
+  display: flex;
+  gap: 20px;
+}
+
+.socials a:hover {
+  color: var(--accent);
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(max-width:600px) {
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #111525;
+    flex-direction: column;
+    padding: 25px;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  section {
+    padding: 65px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#" class="logo"> Felix Tran</a>
+
+      <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#blogs">Blogs</a></li>
+        <li><a href="#teams">Teams</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+
+<main>
+<section class="hero container">
+  <span class="tag">Welcome to my portfolio</span>
+
+  <h1>
+    Building ideas into
+    <span class="gradient">reality.</span>
+  </h1>
+
+  <p>
+    Hello! I'm FELIX TRAN. I am passionate about technology,
+    innovation, collaboration, and creating projects that
+    make a difference.
+  </p>
+
+  <div class="buttons">
+    <a href="#projects" class="btn primary">Explore My Work →</a>
+    <a href="#contact" class="btn secondary">Contact Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="container">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-desc">A little introduction about who I am.</p>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <h3>Who Am I?</h3>
+      <p>
+        I'm FELIX TRAN, someone interested in technology,
+        creativity, leadership, and teamwork.
+
+        Throughout my journey, I have participated in
+        different projects, organizations, and teams
+        where I have developed my skills and learned
+        new things.
+      </p>
+      <p>
+        This website serves as a collection of my work,
+        experiences, accomplishments, and thoughts.
+      </p>
+    </div>
+
+    <div class="about-card">
+      <h3>My Skills & Interests</h3>
+      <div class="skills">
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">Leadership</span>
+        <span class="skill">Teamwork</span>
+        <span class="skill">Problem Solving</span>
+        <span class="skill">Project Management</span>
+        <span class="skill">Creativity</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+<div class="container">
+  <h2 class="section-title">Featured Projects</h2>
+  <p class="section-desc">
+    A collection of projects I have worked on.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-image">💻</div>
+      <div class="card-content">
+        <h3>Project One</h3>
+        <p>
+          A description of your first project,
+          its purpose, and what you accomplished.
+        </p>
+        <a href="#" class="card-link">View Project →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">🚀</div>
+      <div class="card-content">
+        <h3>Project Two</h3>
+        <p>
+          Explain the technologies, ideas,
+          and skills used to create this project.
+        </p>
+        <a href="#" class="card-link">View Project →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">⚡</div>
+      <div class="card-content">
+        <h3>Project Three</h3>
+        <p>
+          Showcase another project, competition,
+          or personal achievement.
+        </p>
+        <a href="#" class="card-link">View Project →</a>
+      </div>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- BLOGS -->
+
+<section id="blogs">
+<div class="container">
+  <h2 class="section-title">My Blogs</h2>
+  <p class="section-desc">
+    Thoughts, experiences, lessons, and insights.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-image">✍️</div>
+      <div class="card-content">
+        <h3>My Journey in Technology</h3>
+        <p>
+          Sharing my experiences and how I
+          started exploring technology.
+        </p>
+        <a href="#" class="card-link">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">📚</div>
+      <div class="card-content">
+        <h3>Lessons From Teamwork</h3>
+        <p>
+          What I learned from collaborating
+          with different people and teams.
+        </p>
+        <a href="#" class="card-link">Read Article →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">🌎</div>
+      <div class="card-content">
+        <h3>Ideas and Innovation</h3>
+        <p>
+          Exploring new ideas, creativity,
+          and the importance of innovation.
+        </p>
+        <a href="#" class="card-link">Read Article →</a>
+      </div>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- TEAMS -->
+
+<section id="teams">
+<div class="container">
+  <h2 class="section-title">Teams & Organizations</h2>
+  <p class="section-desc">
+    Organizations, teams, and communities I have participated in.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <div class="card-image">🏆</div>
+      <div class="card-content">
+        <h3>Team Alpha</h3>
+        <p>
+          Describe the team, your role,
+          responsibilities, and contributions.
+        </p>
+        <a href="#" class="card-link">View Portfolio →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">🤝</div>
+      <div class="card-content">
+        <h3>Organization Beta</h3>
+        <p>
+          Explain your involvement, projects,
+          events, and experiences.
+        </p>
+        <a href="#" class="card-link">View Portfolio →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-image">🌟</div>
+      <div class="card-content">
+        <h3>Community Gamma</h3>
+        <p>
+          Highlight your contributions,
+          achievements, and collaborations.
+        </p>
+        <a href="#" class="card-link">View Portfolio →</a>
+      </div>
+    </article>
+
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+<div class="container">
+  <div class="contact-box">
+    <h2 class="section-title">Let's Connect</h2>
+    <p>
+      Interested in collaborating, discussing ideas,
+      or learning more about my work?
+      Feel free to connect with me.
+    </p>
+
+    <a href="mailto:YOUR_EMAIL@example.com"
+       class="btn primary">
+       Get In Touch →
+    </a>
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container footer-content">
+  <p>© 2026 FELIX TRAN. All rights reserved.</p>
+
+  <div class="socials">
+    <a href="https://github.com/YOUR_USERNAME">GitHub</a>
+    <a href="#">LinkedIn</a>
+    <a href="mailto:YOUR_EMAIL@example.com">Email</a>
+  </div>
+</div>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navLinks")
+    .classList.toggle("active");
+}
+
+// Close mobile menu after selecting a section
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navLinks")
+      .classList.remove("active");
+  });
+});
+</script>
+
+</body>
+</html>
+>>>>>>> 57f5879 (Initial commit)
